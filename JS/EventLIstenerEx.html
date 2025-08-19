@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReavealContent</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container{
+      border: 3px solid rgb(0, 0, 0);
+      border-radius: 25px;
+      background: linear-gradient(123deg, white,rgb(81, 34, 223));
+    }
+
+    .heading{
+      text-align: center;
+      color: rgb(37, 20, 20);
+    }
+
+    .main{
+      display: flex;
+    }
+
+    .content-text{
+      border: 2px solid rgb(32, 5, 5);
+       border-radius: 24px;
+       display: none;
+    }
+    .reveal-btn{
+      display: block;
+      border: none;
+      background: none;
+      color: white;
+
+      font-size: 25px;
+    }
+  </style>
+</head>
+<body>
+  
+
+  <div class="container">
+
+    <h1 class="heading">Event-LIstener</h1>
+
+    <div class="main">
+      <button class="reveal-btn">Read More</button>
+
+    <div class="content-text">
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Culpa nulla adipisci, suscipit praesentium sit nisi illum molestiae, minus, magnam eveniet perferendis incidunt ea ut enim nemo earum. Vitae, aspernatur ipsum?
+    </div>
+    </div>
+
+  </div> 
+
+  <script>
+    const ReavealBT = document.querySelector('.reveal-btn');
+    const reavealcontent =document.querySelector('.content-text')
+
+    function show(){
+
+      if(reavealcontent.classList.contains('reveal-btn')){
+        reavealcontent.classList.remove('reveal-btn');
+      }
+      else{
+        reavealcontent.classList.add('reveal-btn');
+      }
+    }
+
+    ReavealBT.addEventListener('click',show);
+  </script>
+</body>
+</html>
